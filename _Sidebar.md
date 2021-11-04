@@ -1,5 +1,6 @@
 # 📑 Project
 [Doel](https://github.com/AllyssaA/Functional-Programming/wiki/Doel)<br>
+[Proces](https://github.com/AllyssaA/Functional-Programming/wiki/Proces)<br>
 [Recap](https://github.com/AllyssaA/Functional-Programming/wiki/Recap)
 # 🔍 Research 
 [Functional Programming](https://github.com/AllyssaA/Functional-Programming/wiki/Research)
