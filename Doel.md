@@ -1,0 +1,1 @@
+Het doel van dit project is om te leren hoe je Functional Programming kan toepassen met JavaScript. Functional Programming is onderdeel van de Tech Track. Tech Track duurt zes weken lang waarbij er om de twee weken een nieuw vak/onderwerp wordt behandeld. Bij Functional Programming leer je hoe je data kan opschonen door gebruik van JavaScript. 
