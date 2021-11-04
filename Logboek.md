@@ -1,5 +1,3 @@
-**Inhoudsopgave**
-
 
 # Dag 1 
 25-10-21
