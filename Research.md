@@ -1,5 +1,14 @@
 **Inhoudsopgave**
 
+* [Functional Programming](https://github.com/AllyssaA/Functional-Programming/wiki/Research#functional-programming)
+  * [Pure functions](https://github.com/AllyssaA/Functional-Programming/wiki/Research#pure-functions)
+  * [Immutability](https://github.com/AllyssaA/Functional-Programming/wiki/Research#immutability)
+  * [First class functions](https://github.com/AllyssaA/Functional-Programming/wiki/Research#first-class-functions)
+  * [Higher order functions](https://github.com/AllyssaA/Functional-Programming/wiki/Research#higher-order-functions)
+  * [Function composition](https://github.com/AllyssaA/Functional-Programming/wiki/Research#function-composition)
+* [Clean data](https://github.com/AllyssaA/Functional-Programming/wiki/Research#clean-data)
+* [Bronnen](https://github.com/AllyssaA/Functional-Programming/wiki/Research#bronnen)
+
 
 # Functional programming
 
